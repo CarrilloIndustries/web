@@ -5,6 +5,15 @@ All notable changes to this project are documented here. Format follows
 [Semantic Versioning](https://semver.org/). One entry is added on every push,
 and the version is bumped to match.
 
+## [1.1.1] - 2026-11-30
+
+### Changed
+- The client preview moved from `preview/casefloors/` to
+  `preview/flooring-collective/` to match the new name.
+
+### Added
+- A redirect page at `preview/casefloors/`, so the old link still works.
+
 ## [1.1.0] - 2026-11-30
 
 ### Changed
