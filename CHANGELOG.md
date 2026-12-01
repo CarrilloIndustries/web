@@ -5,6 +5,13 @@ All notable changes to this project are documented here. Format follows
 [Semantic Versioning](https://semver.org/). One entry is added on every push,
 and the version is bumped to match.
 
+## [1.2.0] - 2026-11-30
+
+### Added
+- The Flooring Collective in the portfolio's Work section: a `catalog.json`
+  entry that links to `preview/flooring-collective/`, and its card thumbnail
+  `thumbs/flooring-collective.jpg`.
+
 ## [1.1.1] - 2026-11-30
 
 ### Changed
