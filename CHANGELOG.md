@@ -5,6 +5,14 @@ All notable changes to this project are documented here. Format follows
 [Semantic Versioning](https://semver.org/). One entry is added on every push,
 and the version is bumped to match.
 
+## [1.2.1] - 2026-12-01
+
+### Changed
+- The home page no longer says every brand in the Work section is made up. The
+  intro, the Work section note, the "Are the businesses real?" answer and the
+  footer note now say that The Flooring Collective is a client project, shown
+  with permission, and the rest are samples. The README says the same.
+
 ## [1.2.0] - 2026-11-30
 
 ### Added
