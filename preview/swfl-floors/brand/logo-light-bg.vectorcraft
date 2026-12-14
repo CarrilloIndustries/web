@@ -5,14 +5,11 @@
   "pdfCompatible": true,
   "pdf": {
     "mime": "application/pdf",
-    "blob": [
-      0,
-      8599
-    ]
+    "data": "JVBERi0xLjcKJYCAgIAKCjEgMCBvYmoKPDwvVHlwZS9QYWdlcy9Db3VudCAxL0tpZHNbOSAwIFJdPj4KZW5kb2JqCjIgMCBvYmoKPDwvUHJvY1NldFsvUERGL1RleHQvSW1hZ2VDL0ltYWdlQl0vRm9udDw8L2YwIDMgMCBSL2YxIDYgMCBSPj4+PgplbmRvYmoKMyAwIG9iago8PC9UeXBlL0ZvbnQvU3VidHlwZS9UeXBlMC9CYXNlRm9udC9UR01aTE8rSGFua2VuR3JvdGVzay1SZWd1bGFyL0VuY29kaW5nL0lkZW50aXR5LUgvRGVzY2VuZGFudEZvbnRzWzQgMCBSXS9Ub1VuaWNvZGUgMTEgMCBSPj4KZW5kb2JqCjQgMCBvYmoKPDwvVHlwZS9Gb250L1N1YnR5cGUvQ0lERm9udFR5cGUyL0Jhc2VGb250L1RHTVpMTytIYW5rZW5Hcm90ZXNrLVJlZ3VsYXIvQ0lEU3lzdGVtSW5mbzw8L1JlZ2lzdHJ5KEFkb2JlKS9PcmRlcmluZyhJZGVudGl0eSkvU3VwcGxlbWVudCAwPj4vRm9udERlc2NyaXB0b3IgNSAwIFIvRFcgMC9DSURUb0dJRE1hcC9JZGVudGl0eS9XWzAgMCA1MDQgMSAxIDU4MyAyIDIgOTk0IDMgMyA1NTMgNCA0IDUxMF0+PgplbmRvYmoKNSAwIG9iago8PC9UeXBlL0ZvbnREZXNjcmlwdG9yL0ZvbnROYW1lL1RHTVpMTytIYW5rZW5Hcm90ZXNrLVJlZ3VsYXIvRmxhZ3MgMTMxMDc2L0ZvbnRCQm94WzcgLTE1IDk4NyA3MTVdL0l0YWxpY0FuZ2xlIDAvQXNjZW50IDEwMDAvRGVzY2VudCAtMzAzL0NhcEhlaWdodCA2OTcvU3RlbVYgOTUuNC9DSURTZXQgMTAgMCBSL0ZvbnRGaWxlMiAxMiAwIFI+PgplbmRvYmoKNiAwIG9iago8PC9UeXBlL0ZvbnQvU3VidHlwZS9UeXBlMC9CYXNlRm9udC9ZR1FRSUsrRnJhdW5jZXMtOXB0QmxhY2svRW5jb2RpbmcvSWRlbnRpdHktSC9EZXNjZW5kYW50Rm9udHNbNyAwIFJdL1RvVW5pY29kZSAxNCAwIFI+PgplbmRvYmoKNyAwIG9iago8PC9UeXBlL0ZvbnQvU3VidHlwZS9DSURGb250VHlwZTIvQmFzZUZvbnQvWUdRUUlLK0ZyYXVuY2VzLTlwdEJsYWNrL0NJRFN5c3RlbUluZm88PC9SZWdpc3RyeShBZG9iZSkvT3JkZXJpbmcoSWRlbnRpdHkpL1N1cHBsZW1lbnQgMD4+L0ZvbnREZXNjcmlwdG9yIDggMCBSL0RXIDAvQ0lEVG9HSURNYXAvSWRlbnRpdHkvV1swIDAgNTAwIDEgMSA2MTUuNSAyIDIgMzIxIDMgMyA1OTguNSA0IDQgNDgxIDUgNSA0OTFdPj4KZW5kb2JqCjggMCBvYmoKPDwvVHlwZS9Gb250RGVzY3JpcHRvci9Gb250TmFtZS9ZR1FRSUsrRnJhdW5jZXMtOXB0QmxhY2svRmxhZ3MgMTMxMDc2L0ZvbnRCQm94WzM2IC0yNDAgNTk2LjUgNzY0XS9JdGFsaWNBbmdsZSAwL0FzY2VudCA5NzgvRGVzY2VudCAtMjU1L0NhcEhlaWdodCA3MDAvU3RlbVYgMjE3LjQwMDAxL0NJRFNldCAxMyAwIFIvRm9udEZpbGUyIDE1IDAgUj4+CmVuZG9iago5IDAgb2JqCjw8L1R5cGUvUGFnZS9SZXNvdXJjZXMgMiAwIFIvTWVkaWFCb3hbMCAwIDYwMC4zNzYgMjMyLjU2XS9CbGVlZEJveFswIDAgNjAwLjM3NiAyMzIuNTZdL1RyaW1Cb3hbMCAwIDYwMC4zNzYgMjMyLjU2XS9QYXJlbnQgMSAwIFIvQ29udGVudHMgMTYgMCBSPj4KZW5kb2JqCjEwIDAgb2JqCjw8L0xlbmd0aCA5L0ZpbHRlci9GbGF0ZURlY29kZT4+CnN0cmVhbQp4nPsBAAD5APkKZW5kc3RyZWFtCmVuZG9iagoxMSAwIG9iago8PC9MZW5ndGggMzYyL1R5cGUvQ01hcC9GaWx0ZXIvRmxhdGVEZWNvZGUvV01vZGUgMD4+CnN0cmVhbQp4nG1Sy27DIBC8+yu2B6TkkBonaStFUaTWqSUf8lASpWcH1i5SDAjwIX9fAXZSVT0Amt3ZnVmAPO2Pk3euLjiZPVM4oFWdYTjJN5VOCFkr1rUo3RaRIx+ydgHaKGbRQV6uSylcQkgp2bXjOHD+o3xgI+SD4DUg76xTbULISbgrLmAUAxA8QclROuFuQMcJIWc0Vii5gCwh5FPyXLXenE3SXgPSvVHsiA5qIbnpleDidZNsClww16Ows7bSofh4sw7bUtYKZpHFO90zAQDSAzbCOnODUTA2Bo51zOwMRyNkA6PB7K/ksdP6it4k0BBFycOZ+uG3VYuQ9gPfo+c4JWSP0OmmsW+Qfm0UH0AWLTLF0eqKoalkg8mSUkpXsCyKolh5xT/5eay61Oy7MoGdrWBJ6ctsFdA0oreIZgHNXyOaR5SHvn0Hr+Av8j4S64xB6cI9Bv/erJB4fxCttK8KK7zk8Ck82hU/IrLSZAplbmRzdHJlYW0KZW5kb2JqCjEyIDAgb2JqCjw8L0xlbmd0aCA5NjAvRmlsdGVyL0ZsYXRlRGVjb2RlPj4Kc3RyZWFtCnicnZXLbxtFHMc/sxs7jpq0cR5uGpVk41A3rhy7sRMnjSPaKKFJpVQhbUUfHNDG2dimju3YG5IekMqlIJILUqVCRUGC8kdYQhwqHgcOqIKoSCACHFAPgIREEZes0Y635IV66M6u9jsz39/7t7MIwMN1VEhlr81/vD44CqyBCKcNfc7/wUuvg/gEiKfThu6ZEikQfwHPphfMlfpJPgOlDWjJ5pM6G6ITlBBQv6CvFPAQAWUI0HL6gjH/0aoXlEtQ81whXzIrv/M2uN8BQihEQXwhHqBSCzFvl/dIl7crKm5a74uIdV88sIIxsYigtfKnElS+IgQuf+DooM8Xi8bjA/2BwNGwMtAfj8eivoO1gUC33+1u8fkOdiitLW636DVvNr677/n+9mBbW7x34sqxE6nxM4v+15pjHU0dTa1D0bGLoZOLB1bmAiOJRs3X0vmM9/DJcwPDl2Nj41PdR/Yf8nd0Nh8amR48lRxC2D6q3ytlGiCmxpqb7VvtVmPqD+t3b5Rul27cXb+12r6qlK0T4o6VFF9uTohvrRCCBCjNSpk6GWWrHN6E+M76XDRZfyjltetr1kaVJ/5Wyrhsns1M3BEdSnnzmzUAu3aqeuHrKz9dfvnAyCNU9aG9vPFWp0e+bz+arcxYFVej+jPgRrFXq3LqQ+s+uMYqM5tnXY1S0/bLJf4hqkzQqv5CrRIkISzbF1q4iMmb3JISLnodnbvl7XkDH6IiauqAe7anEgsOc8/BCvv50cEqp/jNwTWERMjBLtrFJQe7OSaKDvbgF+85uI4e8amD9+EXvzq4nhHF4+AG4VfGHbyfuDrPGHkKXKNIhhRpTDSiHCdKHxoXSGOgMYlOjqsY5NCYoEgeE4MSV9F4Qc5fwSAp5UdZwiRNniIlNHqkXpMCJYaJECFFRjKWmCVMkjwLRFhApyhnWfKkyLNEiQjpbdZ7Se2wHnyib+cwSLFEVmqOEeY4fcRIMMk4Y0xLtCW/U7p3l/yTs7CT+yKGjD5DXrK3bD+tvXHJsqtkz+y6hRklyzxFDObIo3H2vwxWq6IzR4bsnvxvz2g1/7sZy3KEmcVw2EkMwuQwMIlQ2Kbd7pKMrPRpGa3dA+fJM4/JsvTI7qEqI0tGaspRkl5rLJFjTmZLkz1hc89zhik0pik40W9pntqhIYS2J9d9hOVT7d//s/vYG51X0WUMOrNk5c6y05v2rm13lBmJTYbR9uSpRFJ+OwVMSoSlF1nCsvdTRJjmNFNPKcXjs6ryBj27zhbnhLL/SAwTJPIvi9sxxAplbmRzdHJlYW0KZW5kb2JqCjEzIDAgb2JqCjw8L0xlbmd0aCA5L0ZpbHRlci9GbGF0ZURlY29kZT4+CnN0cmVhbQp4nPsDAAD9AP0KZW5kc3RyZWFtCmVuZG9iagoxNCAwIG9iago8PC9MZW5ndGggMzY3L1R5cGUvQ01hcC9GaWx0ZXIvRmxhdGVEZWNvZGUvV01vZGUgMD4+CnN0cmVhbQp4nG2SzW7CMBCE73mK7cESHGgcoFRCCKkNjZQDPyKoPQd7SS0R27KdA29f2U6gqnpIom937Jm1Q54O1eSNqzNOZs8UjmhVZxhO8m2tE0I2inUtSrdD5MiHrl2CNopZdJCXm1IKlxBSSnbtOA6a/yTv2Aj5EHgPyDvrVJsQchLuiksYxQKETFBylE64G9BxQsgnGiuUXEKWEPIhea5aH84mae8B6cEoVqGDi5Dc9E5w9r5JNgUumOspvFlb67C4ulmHbSkvCmZRxTvdKwEA0iM2wjpzg1EINgaOl9jZG45GyAZGQ9hfzarT+oo+JNBQRcnDN/XD7+oWIe0Hvlf7KSF7lE43jf0G6ddW8QGyGJEpjlbXDE0tG0xWlFK6hlVRFMXaO/7pv8RV5wv7rk1QZ2tYUTpfrANNAy3ySLNIRaR5oNdppJdIs+DS7+f9/LHeB2SdMShdONUwjY8uJN6vRyvtV4Un3Ovwi3jaFz/9iNUlCmVuZHN0cmVhbQplbmRvYmoKMTUgMCBvYmoKPDwvTGVuZ3RoIDEzMzQvRmlsdGVyL0ZsYXRlRGVjb2RlPj4Kc3RyZWFtCnicnZNraBxVGIafuexs0jTJ7uzOzHa7SWY3m92UmE2y2Z2YXtQ2TUy1JW0upVWLbpNtdmtuJlub/qm1Ff1RL1gRKrXWH+IFUZB6AamCgvgnoKKIF5QqQkV/COINNFuZ6RQSW1CcYWbeOed83/u97/kOAlDBESQYnzi07/cXT54HHgRpXyGfG4u++coFkH4BrEIhn1M/qngU5GuAeGGyNG8cFn4HeTsQmpgezUktYhPIBaBmMjc/QyU3gzwPmFO5yfyNN+TXgXwSpMzM9Fwp9ebsW+BdADKIjJVN6T7PH0h4IeCP+pui/uiYZC5uFnctPl82vZ/90Tzm9SFSBPkFz2nS9IOQtqzOtG4EdMWrJJIpsbHRH9QNQ9e1oNIYjSWyma4uy8r6M4lkMpHNWJ1CNG11WVaXtSQmKk0l081aNFq1w7sqpDWtbB/ec/1XofCusF5vLv5m1rd0h8LhUHdLvSmoQs91nT4lpLasuFmpDQbjtatau1vLT3rmA6qZLH8VMmXZFx4vxv98wmiQV3pWGVo4rCWrq70RQ44bEW91dVJftTjS0a9rgthS/jRcr3hrtJY2FcFWJN7k+YAkCP/UYS0Rcvm3M60LX6hqUzAQqSsfrFutBpKq6vNnVV9w9RvN7f5Y1PPwn1pDvbJC0X0Bwwj4NO8Kb8SUN4Z1SfaoNX5txebalXEQ6b94QR6TFqilwfbVYVYaYw6XFbhOTKZEb41o1Ivirad+PPbAT6dP/XDfAz991zukh4xdh/p6hzTD2D0vLdzzzeMPfXP0yLePPXL+3r/uryq8ce+R57asdL82D0jPSAtobAAh44iwRcYS2Wwm0RhTFE0yXPH/pv31ofu33VG4ad366+sa4hvX+HxGw0jIqIuUW5d7cTbdVqPronrivdHJ/C27b+huamjovvs2Yer84mIk4qmW9WbXHKXOFLsum6NXbgpW1SMwePGCdFxaoBeEmKIFdd2oFy8V7VTcGLMrsyx7uDNtZTMJu69s4zrTut7pNqmhK0oimUgIn/duqxscOPXCpvfO9Qxbmh4OBVW1clNVZaqxtjV/1/qdI/G9e44+0XPL0/s3D2aNUCQcqNU8HRUVqZi64bQ005s1rZZAwx2Htx1/1tB1Qwu/H29V/aFte9b0rW28tk2L7D48vPPYllAoFNJWv93Uoup1xV2AfeYF+PrEqx/dXrv+VyTvhwBfnju7wf0WLp5ZPFN1vOIzQEG0Ry/FeJ8pi1D12sUz5Y+rjjuZll6K9D1j8gcUxaP0yy/RL71Lv/Qpg4DGMd7hV2FAOOvWoGB3gpt52WX/VzKLhCBXAk+BiwV8POVikRpedrGExTkXy8T52cUe0oLuYoWY0O/iaiEm7HdxDZb4ID1MM8MhZikyToESJmnancdkmAJ5TPqYJccBphglzxwm25llmv3kGXViNnKAEgWmmXXmmxmn6IwcYC8pRplmkjYnxxh5Zhklxxx5ShxihjxtV7CsuWJkkDzjHGCCHLN0kKLdudcxQg/DrLsiopVuZiixyYkZ5c6raLm0wlyyZqdT4RxFppnCXMZ0K3vpwnLe7eTI0MGe/8Bre1l0+PqcrDbjENPso8RBR4/t9KUVExSdPFOOQ2OYS3wzHVfttUNsYSsmA45/U8syb12W4RrMq2rqIOXu8tV4L1eT425yFB0le5lwZg66u2vP2rwb2eHgEmsxnT4qMcMca2mjjTlGnQ6zHZkj5VQxQcrplnHaGKCPrf8zyj2n5U9I/+M8uacTWMMAg4wIomculZso/Q2RgXWXCmVuZHN0cmVhbQplbmRvYmoKMTYgMCBvYmoKPDwvTGVuZ3RoIDEwNzEvRmlsdGVyL0ZsYXRlRGVjb2RlPj4Kc3RyZWFtCnicrZg7b2Q3DIV7/wqV68IMH5IotQHSpAswXTbVAE4QjIvd/18EepDUTJKFi3Fj8WDuIfWJ4lz7W6KECdMbpTciTFIUSk3Xj4TABXvDPFbUK2pbS9KaldL3PxPlDjWRYPpI3BHyXN+SEAMr5jZjEUyUFZR74RXV8dx1roXGc7e1FnsuHKTg9h6r68451rdE7K4F0yzfHWY0va9zvXLe1tqrCYdRaezn+vLXy/vLby/ffoBHuWeilhAKltZ40JGpqS46GVrpiSpCG4SEALvFt8QiIBlVtsJSgEpLVBkqKZ/KcrqG0hFKHfsJhaGhKp++PUPlEpl3fI3atnJLlC2raZRHVeFr8cp8tXjXdvPYfcJx7u+ex2cIr6aTwZpEuZSEkLOMdR2EOVfopEG4F6BMQbgrSONR+yLcO/DJd8dOd8XBdsdONvyMrGV0sl6Tk+WcoWo5yHJmaPdn5orRdcX5huL1h/Pa3x2PZxC2M2NkEC7pI5EqcBZXbom0Q25ZQ6NGIMiJMQNlZj2UCtLmnTRFGLDT8HElg8ikHM5SgUokX2H08RbONrZHZlcenjteWa2LrS7r4qPyMLTdPTD5FGeZP2NEdKZSWx3MW9YxOWSS7gJY6SDNtQNROUizEkipo1+2xipAmo96QzHSrjjpUIzK4byweXInbfU56Y7QqI+Um3TrgPfn54rTNiV4u+LEw9iIP7B5yuxoeZzKyXvf5YO333fnPSfCQXvHznrFQXrHzjkcN2dLapy9LuPMjaF2io7mhtDuT88V4+yKcw7Faw9j290Dkyd1tt2XLNAm6FGCkgm3WWWmuZMlMTZgSZwL1Lru3hYUOs5RvQUVqDRntQkFWtE5jNxUdYzJyLvjY3xs5W5+bG0PBPe1eCX2AbIr8wHipR+Oa3MPPJ7xqsHUobcTsbWVI47G24hXZwbhHTvgFQffHTveMDS8ltPxelmOl0lBs845tZ+iAv3u3EwwwCY4YRe89nDdm7vn8cy3OW4FROc3YRkdV1y5ze/drHVsYmvju5p7TtwUqLMcQocs84twK0IL3+1QzteXZSw0X0l26hVFH6/47OL9+dmTh9+OV0bv4V2T97AXHS1s+3qg8ZR3Dc2AJdh9zOPTcWGd8HjDQeKD8GiLJlGrx8Z3C4HXhbgRZrpoWVqnuwtzukrQiIJu7dAfzssUJ7yVg7ErRtltnfIDkaeMitKhjKsRlO3eBuW420Z53X6HvENnPOMD8Y7dxg034Z3SCFtRRpiLgoz3vv3xUmDydz8TDO8Wgq4LVrE5+o4eOPwHW1ZMJPxZtC8/XxKmy/ef3jERYrq8h9X4dfn4/ctXRPyKSK9vOVvAr28VLZDXPy6/vvxyua8k9z7/uH5iLV92wvx6+ftf+bjWxA1K6b23z/0zIDJSIuIf7559v3ys5X/W+VgX5/MP83xPIwplbmRzdHJlYW0KZW5kb2JqCjE3IDAgb2JqCjw8L1RpdGxlKFVudGl0bGVkLTIpL0NyZWF0b3IoVmVjdG9yQ3JhZnQpL1Byb2R1Y2VyKFZlY3RvckNyYWZ0KS9Nb2REYXRlKEQ6MjAyNjEyMTEwNjAyNDlaKS9DcmVhdGlvbkRhdGUoRDoyMDI2MTIxMTA2MDI0OVopPj4KZW5kb2JqCjE4IDAgb2JqCjw8L0xlbmd0aCAxMDYwL1R5cGUvTWV0YWRhdGEvU3VidHlwZS9YTUw+PgpzdHJlYW0KPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz48eDp4bXBtZXRhIHhtbG5zOng9ImFkb2JlOm5zOm1ldGEvIiB4OnhtcHRrPSJ4bXAtd3JpdGVyIj48cmRmOlJERiB4bWxuczpyZGY9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkvMDIvMjItcmRmLXN5bnRheC1ucyMiPjxyZGY6RGVzY3JpcHRpb24gcmRmOmFib3V0PSIiIHhtbG5zOmRjPSJodHRwOi8vcHVybC5vcmcvZGMvZWxlbWVudHMvMS4xLyIgIHhtbG5zOnhtcD0iaHR0cDovL25zLmFkb2JlLmNvbS94YXAvMS4wLyIgIHhtbG5zOnhtcE1NPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvbW0vIiAgeG1sbnM6eG1wVFBnPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvdC9wZy8iICB4bWxuczpwZGY9Imh0dHA6Ly9ucy5hZG9iZS5jb20vcGRmLzEuMy8iID48ZGM6dGl0bGU+PHJkZjpBbHQ+PHJkZjpsaSB4bWw6bGFuZz0ieC1kZWZhdWx0Ij5VbnRpdGxlZC0yPC9yZGY6bGk+PC9yZGY6QWx0PjwvZGM6dGl0bGU+PHhtcDpDcmVhdG9yVG9vbD5WZWN0b3JDcmFmdDwveG1wOkNyZWF0b3JUb29sPjxwZGY6UHJvZHVjZXI+VmVjdG9yQ3JhZnQ8L3BkZjpQcm9kdWNlcj48eG1wOk1vZGlmeURhdGU+MjAyNi0xMi0xMVQwNjowMjo0OSswMDowMDwveG1wOk1vZGlmeURhdGU+PHhtcDpDcmVhdGVEYXRlPjIwMjYtMTItMTFUMDY6MDI6NDkrMDA6MDA8L3htcDpDcmVhdGVEYXRlPjx4bXBUUGc6TlBhZ2VzPjE8L3htcFRQZzpOUGFnZXM+PGRjOmZvcm1hdD5hcHBsaWNhdGlvbi9wZGY8L2RjOmZvcm1hdD48eG1wTU06SW5zdGFuY2VJRD5mZEMvWXhhUEEwTzN3Tlh3UnVqTHBRPT08L3htcE1NOkluc3RhbmNlSUQ+PHhtcE1NOkRvY3VtZW50SUQ+ZmRDL1l4YVBBME8zd05Yd1J1akxwUT09PC94bXBNTTpEb2N1bWVudElEPjx4bXBNTTpSZW5kaXRpb25DbGFzcz5kZWZhdWx0PC94bXBNTTpSZW5kaXRpb25DbGFzcz48cGRmOlBERlZlcnNpb24+MS43PC9wZGY6UERGVmVyc2lvbj48L3JkZjpEZXNjcmlwdGlvbj48L3JkZjpSREY+PC94OnhtcG1ldGE+PD94cGFja2V0IGVuZD0iciI/PgplbmRzdHJlYW0KZW5kb2JqCjE5IDAgb2JqCjw8L1R5cGUvQ2F0YWxvZy9QYWdlcyAxIDAgUi9NZXRhZGF0YSAxOCAwIFI+PgplbmRvYmoKeHJlZgowIDIwCjAwMDAwMDAwMDAgNjU1MzUgZg0KMDAwMDAwMDAxNiAwMDAwMCBuDQowMDAwMDAwMDY3IDAwMDAwIG4NCjAwMDAwMDAxNDcgMDAwMDAgbg0KMDAwMDAwMDI4OSAwMDAwMCBuDQowMDAwMDAwNTM0IDAwMDAwIG4NCjAwMDAwMDA3NDQgMDAwMDAgbg0KMDAwMDAwMDg4MiAwMDAwMCBuDQowMDAwMDAxMTM1IDAwMDAwIG4NCjAwMDAwMDEzNDkgMDAwMDAgbg0KMDAwMDAwMTUxMCAwMDAwMCBuDQowMDAwMDAxNTg2IDAwMDAwIG4NCjAwMDAwMDIwMzUgMDAwMDAgbg0KMDAwMDAwMzA2NCAwMDAwMCBuDQowMDAwMDAzMTQwIDAwMDAwIG4NCjAwMDAwMDM1OTQgMDAwMDAgbg0KMDAwMDAwNDk5OCAwMDAwMCBuDQowMDAwMDA2MTM5IDAwMDAwIG4NCjAwMDAwMDYyODAgMDAwMDAgbg0KMDAwMDAwNzQxNyAwMDAwMCBuDQp0cmFpbGVyCjw8L1NpemUgMjAvUm9vdCAxOSAwIFIvSW5mbyAxNyAwIFIvSURbKGZkQy9ZeGFQQTBPM3dOWHdSdWpMcFE9PSkoZmRDL1l4YVBBME8zd05Yd1J1akxwUT09KV0+PgpzdGFydHhyZWYKNzQ3OQolJUVPRg=="
   },
   "document": {
     "version": 3,
-    "title": "Untitled-3",
+    "title": "Untitled-2",
     "units": "Points",
     "rulers": "artboard",
     "color_mode": "Rgb",
@@ -22,9 +19,9 @@
         "name": "Artboard 1",
         "rect": {
           "x0": 110.0,
-          "y0": 130.0,
-          "x1": 890.992,
-          "y1": 350.0
+          "y0": 125.0,
+          "x1": 710.376,
+          "y1": 357.56
         },
         "show_center_mark": false,
         "show_cross_hairs": false
@@ -52,9 +49,9 @@
                       "type": "solid",
                       "color": {
                         "model": "rgb",
-                        "r": 0.2901961,
-                        "g": 0.25490198,
-                        "b": 0.24313726
+                        "r": 0.2509804,
+                        "g": 0.21960784,
+                        "b": 0.21176471
                       }
                     }
                   },
@@ -1562,16 +1559,16 @@
                   0.0,
                   1.0,
                   380.0,
-                  215.0
+                  225.0
                 ],
                 "runs": [
                   {
-                    "text": "THE FLOORING",
+                    "text": "SWF",
                     "style": {
                       "font_family": "Hanken Grotesk",
-                      "font_style": "SemiBold",
-                      "size": 40.0,
-                      "tracking": 260.0,
+                      "font_style": "Black",
+                      "size": 100.0,
+                      "tracking": 60.0,
                       "baseline_shift": 0.0,
                       "h_scale": 100.0,
                       "v_scale": 100.0,
@@ -1580,9 +1577,38 @@
                         "type": "solid",
                         "color": {
                           "model": "rgb",
-                          "r": 0.9607843,
-                          "g": 0.7137255,
-                          "b": 0.44313726
+                          "r": 0.7294118,
+                          "g": 0.5058824,
+                          "b": 0.32941177
+                        }
+                      },
+                      "stroke": {
+                        "type": "none"
+                      },
+                      "stroke_width": 0.0,
+                      "underline": false,
+                      "strikethrough": false,
+                      "all_caps": false
+                    }
+                  },
+                  {
+                    "text": "L",
+                    "style": {
+                      "font_family": "Hanken Grotesk",
+                      "font_style": "Black",
+                      "size": 100.0,
+                      "tracking": 0.0,
+                      "baseline_shift": 0.0,
+                      "h_scale": 100.0,
+                      "v_scale": 100.0,
+                      "rotation": 0.0,
+                      "fill": {
+                        "type": "solid",
+                        "color": {
+                          "model": "rgb",
+                          "r": 0.7294118,
+                          "g": 0.5058824,
+                          "b": 0.32941177
                         }
                       },
                       "stroke": {
@@ -1620,12 +1646,12 @@
                   0.0,
                   0.0,
                   1.0,
-                  374.0,
-                  318.0
+                  376.0,
+                  329.0
                 ],
                 "runs": [
                   {
-                    "text": "Collective",
+                    "text": "Floors",
                     "style": {
                       "font_family": "Fraunces",
                       "font_style": "SemiBold",
@@ -1639,9 +1665,9 @@
                         "type": "solid",
                         "color": {
                           "model": "rgb",
-                          "r": 0.93333334,
-                          "g": 0.92156863,
-                          "b": 0.84705883
+                          "r": 0.2509804,
+                          "g": 0.21960784,
+                          "b": 0.21176471
                         }
                       },
                       "stroke": {
@@ -2613,139 +2639,9 @@
       "copyrightStatus": "unknown",
       "copyrightNotice": "",
       "copyrightUrl": "",
-      "created": 1796071759,
+      "created": 1796968969,
       "modified": null
     }
   },
   "images": {}
 }
- VCBLOBS %PDF-1.7
-%ÄÄÄÄ
-
-1 0 obj
-<</Type/Pages/Count 1/Kids[9 0 R]>>
-endobj
-2 0 obj
-<</ProcSet[/PDF/Text/ImageC/ImageB]/Font<</f0 3 0 R/f1 6 0 R>>>>
-endobj
-3 0 obj
-<</Type/Font/Subtype/Type0/BaseFont/QNXHXJ+HankenGrotesk-Regular/Encoding/Identity-H/DescendantFonts[4 0 R]/ToUnicode 11 0 R>>
-endobj
-4 0 obj
-<</Type/Font/Subtype/CIDFontType2/BaseFont/QNXHXJ+HankenGrotesk-Regular/CIDSystemInfo<</Registry(Adobe)/Ordering(Identity)/Supplement 0>>/FontDescriptor 5 0 R/DW 0/CIDToGIDMap/Identity/W[0 0 507.00003 1 1 585 2 2 688 3 3 580 4 4 260 5 5 560 6 6 501 7 7 748 8 8 607 9 9 258 10 10 685 11 11 734]>>
-endobj
-5 0 obj
-<</Type/FontDescriptor/FontName/QNXHXJ+HankenGrotesk-Regular/Flags 131076/FontBBox[12 -14 704 711]/ItalicAngle 0/Ascent 1000/Descent -303/CapHeight 697/StemV 95.4/CIDSet 10 0 R/FontFile2 12 0 R>>
-endobj
-6 0 obj
-<</Type/Font/Subtype/Type0/BaseFont/QYPMWY+Fraunces-9ptBlack/Encoding/Identity-H/DescendantFonts[7 0 R]/ToUnicode 14 0 R>>
-endobj
-7 0 obj
-<</Type/Font/Subtype/CIDFontType2/BaseFont/QYPMWY+Fraunces-9ptBlack/CIDSystemInfo<</Registry(Adobe)/Ordering(Identity)/Supplement 0>>/FontDescriptor 8 0 R/DW 0/CIDToGIDMap/Identity/W[0 0 500 1 1 705.5 2 2 598.5 3 3 321 4 4 535.5 5 5 526 6 6 391 7 7 319 8 8 563]>>
-endobj
-8 0 obj
-<</Type/FontDescriptor/FontName/QYPMWY+Fraunces-9ptBlack/Flags 131076/FontBBox[4 -240 672 764]/ItalicAngle 0/Ascent 978/Descent -255/CapHeight 700/StemV 217.40001/CIDSet 13 0 R/FontFile2 15 0 R>>
-endobj
-9 0 obj
-<</Type/Page/Resources 2 0 R/MediaBox[0 0 780.992 220]/BleedBox[0 0 780.992 220]/TrimBox[0 0 780.992 220]/Parent 1 0 R/Contents 16 0 R>>
-endobj
-10 0 obj
-<</Length 10/Filter/FlateDecode>>
-stream
-xú˚ˇ 
-endstream
-endobj
-11 0 obj
-<</Length 396/Type/CMap/Filter/FlateDecode/WMode 0>>
-stream
-xúmíÀjÎ0Ü˜~ä9A∫»±úK/!Z∑/⁄î¶úÆií
-bIHÚ"oêFNKÈ¬6ﬂÃ?ûFb^w”{iˆ8ùˇÂÜﬁN‡¥~Ól¡ÿ£Cè:º Jîc÷Ø¿:#<®€«V´P0÷jq$éöﬂ$xT˙K{@=¯`˙Ç±wN∏Ç	 yÇV¢*úÅ_å˝CÁï—+®
-∆û¥¨MÕ˘¢Ã=†|uFÏ0¿AiÈr'ÿ«æE5©D»îﬁ¢Ôl*ﬁù}¿æ’sR…¡f% @˘ÜGÂÉ;√$ªâ lùDßÙ&£Ÿo…›`Ì	£I‡)äZ¶oáÈzÑ2|âÊ)°˙
-Ωü-ÊîœFéPëEa$z€	tù>b±ÊúÛ¨õ¶i6±„è|ïÀˆÒŸπ$Ø6∞Ê|πÿ$ö%Z‹ÕâñDãD3N¥§‹5—5QMtC‘›Rá—ÂÓàÓâûààníıÏ1œÍ≤518á:§£J+ä˚P/gnççUÈIóeºwë∂ÕÃ)Âà
-endstream
-endobj
-12 0 obj
-<</Length 1208/Filter/FlateDecode>>
-stream
-xúùï]hWÜüs&â±∆ò5?ñ†∏?Õè&Ÿ$ªÓJcåÜÑå“h4Jâ¥…&Ÿ?›ød'çˆ™ÖñR-•E(Ç•QzUiÈEªJ¢“ˆBJ/ä-FäPlÎU©Pêùî9;—ç/<√¿{fﬁÔ˚ﬁÔ=ﬂŒ"ÄJ^GÉXÚTÙü˜æöﬁy<	œ∏/{‰ø@0èÑ+áE¥.‡πx 8Ÿ¯º|¥1†+ôôk‰†Ω	4¶¬'≥‘∞¥è g:úäDœ8@[Ç≤æl&gpôø,@àÔƒ4÷Åﬂ·r4π.ü8oæ/ö_äfK´xA»^ô/≤<WΩ«ÒÁ≤Ï∫)Gc±¬Ë 2œãaeÚ;<óC7Dèaòﬂ ºy[l+Ë¢€ºn≥VŸÆ˙’K◊ÕÀbøπ$é…|,ˇ>V¬]_¬uôÊOä∑öS‹ëy mı∫!:dæp%í∂ïøÂíº∆&∂Cπªπ9∞+Ù˚ÍÎ**Z|¡``Ws≥«]QQ_◊– å©≥°–Ÿ©ôs°±s”ìÅ¿‰@ˇd`W∏z¸R2ui||1ùZO˜Õ:<€∑wv‰Ï^–î“dûj6≥U©(Ê_Áv{<ó∂ªV¯}¡†U»£ﬂ
-≈ªOL◊y7ƒ3ü/,ôŸâÊ=Oo”ÑÃwèÔ}9Vi˛*|’Êí8≥π˝NáÌ1_Àº5;Vá∫!Û›v(˙¿{·±º~á~RŸfºf~±UÊÀ“]–•ßp°ºXî◊h.:Q4bÀ∫bˇu~_ü∂x.áßeKµ©W>ùùJ]Ù$üù—˚-?˙›CΩMç◊Dm¥¶Æv_®z¸“/ã„……ñ}C}Ÿ≥}µﬁ–æˆ#1ÛÙ©ö÷@#ñz–¥±M~8?±©˜öv«¬[ß∑´aºı·Ω©ï£ÊJyçˆPÅ¥û„¥;ÊèP>∞r¥p®ºFe*]U‚>>yê*˘∫De ª–≈=tyó69Å.$∫¸].”‘—D/£åeûO¯ô€‹[g-ñ«ˆÆtY˚ç|åÜ([\µ∫RX∞ï´6ñT≥lcç˝‹µqÌ¢›∆Â4äól\¡N1g„J‹‚Çç◊”*æ±Ò‹‚wW—++mºQ∏Â†ç´	jQ»êÂs$à«¿âè.|t„då8ú LöDH„Dgérú¿…µ?NÑiﬂœ<q2Ãë√I´ kê%Gùt#°ÛL·eö):IfNÌídàëaûùƒK™w[S}«µç!∆<IïŸèó.∫Ò≥á2¿àB„◊Fw<ˇd÷r_$¢∫OêQÏáµü∂ﬁ†bYßdÌ¨sÛ“Oí(sDò!ÉìC,ûJò$Ûø‘—¢ˇè2‘ÂeäàÕû&Çó4:…ñd∑¶$°NzHukÕ@àQî"kÜäå$	ï)MN©v2OöÂñSÕÑ≈qêaúåêµªòyxMÜvúèy›çW›≈˘˝ø∫´j¬ºJXıfä§z≥`œ¶ı÷™€œQÖzp>ÊSéiı€…bê√´T$Ò™Ÿè—…C?eîıO§÷ €¥>Úm±øf¿n⁄hEcù¯–N7;·?◊@å{
-endstream
-endobj
-13 0 obj
-<</Length 10/Filter/FlateDecode>>
-stream
-xú˚ﬂ  ÄÄ
-endstream
-endobj
-14 0 obj
-<</Length 381/Type/CMap/Filter/FlateDecode/WMode 0>>
-stream
-xúmíÀn¬0E˜˘äÈ¬,húÚjBjC#eTPµÎ`‘±-€Y˜ï°U’Öcùô;ô;∂…›€aÙÃ’G„{
-{¥™3GÂ¶—!k≈∫•€"r‰}÷.@≈,:(Îu-ÖÀ©%ªt{Õí<˘#=†Ï¨SmF»ªp\¿  xÇö£t¬]Å3B>–X°‰äåêW…K’zs6ÀS»ﬂåbtpíõ‘	éæoV< Ã%
-_÷6:Æ÷a[ÀìÇqTÒN'% @æ«≥∞Œ\aåÅ„)fvÜ£ÚÉﬁÏØ‰°”˙Çﬁ$–E…√û˚·∑MãêßÅo—4%?°˜´∆ÙÉ¸s£xE¥»G´Ü¶ëgÃñîR∫ÇeUU’ w¸ìåU«˚jLP+XR:Ø=öUë∆ë HìH”H”H©nh>â4èπßHè17~RgÔÃ_¿Ì(XgJŒ?ÃÌáo©ïˆUaÖ–?&OªÍWR›<
-endstream
-endobj
-15 0 obj
-<</Length 1520/Filter/FlateDecode>>
-stream
-xúùS{lSU˛Óªl–«Ì}t›∆nª≠*›Ë⁄[aÜ£É)ÏÅBåëÆ-Îd¨ÀV#<„aÇ8ßHPDb‚€¯à.Q"j4—ÑDçˇ@î8q&&Fâ¨5˜Ïyâ˜ÊﬁÛùﬂ9Á˜˝ﬂ¿Ç!0@g˜‡⁄ÉE?éx`{R…X¬ÛÓ„ {ÄûJ%c‚óñ˝ PñZüŸË=MGnï1ÔN«cl/7
-põHÎc{1Ä{Ä÷[ü\Ró¨∏◊&‘õÓœ‰~§6ñ B†ë»jÃNÓÄ”·qî{û£M6–´&_»j¬ôK	¡
-+rgπ:Ó™J≤“•ﬁ2:uΩ:®(’A2™NÖÁ}˛ Ìµ“≤$ÊàÆ´ä¬’›=˙≈7ŸO^Né˝9öÿ“$ª
-›Nó•À‚™ÚÁÎ;æπ]Õñ3{w}ôQ‰∞[©ﬁ∆ëçMÔQMßû•lü¶˝•^µ(˚ÇZûÁ,ÿW€r‡ÀüeŸ“Á≤3¥—‹8õ`N¬ÜÄ
-*ä,Ò|©◊Áát›πÄˆh¡J´3i˙˛C√{~=|ËÁù{~Ω∞∏Mq©´∑…™∫z#sr€˘ßˆùﬂ1Ù˝ì#ﬂmøº;?5∂}Ë˘¶ÈÊ
-QÄ^ }?@9$EU	S©«kE"∫vÑ|~øÔ ¥:®PgE±\rgäEß_Ìé∞hó
-«*™^˜ÿ_r…L>èWÏNUu⁄e!O(“ÿEnÖa9—ÍêÛl”À 
-Kr„ÃEÊ$n3:¿óz¬û`8‰+ıÚº,ôµÆ*Ç—õ©ºç÷0‘LéPœÑ÷¥,\£øs`’.ü®‰€mõ>±yÙ¸–¶Ô~?A∑Ë5˜TÔY∂/˛·GçuíµXnY9p˙Òß/ÓäΩl‰ùgŒ˝√ÌıÖˇ°˛wÓ3+ÍÎ⁄£ÛVX≥r®\îßÃ=Ôé~7¥m¸¶7cÙÿù˜,ô[“–∂l_|Î+´/î¨Er˚c˜˛âGñmçÚ‹}é}	ò8ßj[mpNë #˚¥ßönÙ ˆêyÈ∂ÄK*RÁª<‚:ŸÔT‘H∞|ñKm‚“·∂ÌO»'®fWa∏Üiùaëmí"∫∫
-.øÿ∏¥ÿ7SVÁ∆k∑”>∑[HJbaô°4¢ÄΩ—‹™&Ò¸á~è≈éut0ª'ão‘=◊≠2,+⁄—ƒ˚≠ı--ı≠†`…]bcÃ€\©◊Áß|W"®ˆeâûWùÇSø ¨òvÅ‚y:π∂d∂5{÷.€4ßΩ∏Ä˙@w™eQùX¯õ*Œ.W§‚ Ó.∂ªJƒ5˚ãµ“¢yÈ”~7;çóÌízª]ÊÑº™⁄…c^z®∂*O‡´*Ÿd^‡™ÊM.-s¡–0˘æW&N<hõˇ· ¯ˆ¯[µÊò ù<öø◊r ⁄∞NùûÀ“@˛€π£ŸØÚ˜OW?”òüê‡Ü±Ç}Qz¢l%ñ∞Eà2Vî”[e◊¬@Fqäí®VÍiÍ!û¶!lr]Ôwjµ(vÄ#Äâ)ÿqƒƒ4¨xÕƒt71ã2¸fbAJ11/5Ò K=db+t˙Q‘#ç^¢]ËD
-h¢ä|⁄ëB—á6†q$—+–á4Bqrf6 É“Ë#ÎËD±l@à#çı®$>H¢qƒ–è$2D/í®ºÅe÷ñV$—âËF}òÉ ™»[Éï®G;jn81s—ãÓ"g‚Xwì\¶vhWÌπóDÿè.§—Ì¶˚—ÅtÚØB!Ã¡∑¿k‘≤ã5Øc“XãH>F•ßvt£ã¯È!J@ª™n©™±∑MhÜÜÂ§~=◊xnæ∆√–nö”Ã.ﬂå˜J41<å∫H&Ë&+fwçUÉwZŒ`4¢£z—èy®D%˙'
-3*“è â¢¢ñNTb9—¸?Oô˜6˚5Ç◊›'Û∂°ÀE#ÓC3VˇÔ:ÀY
-endstream
-endobj
-16 0 obj
-<</Length 1091/Filter/FlateDecode>>
-stream
-xú≠ñªé7EÛ˘
-Üû`Àı‡3‡ƒôÅ…,'`Ì†«Äˇ?>™ä=∞-£Mñ˜ÓˆeÒ∞»ÓœÅoﬁà0H¬pnH-S•ÿ«µ£êŒ·ÀüÅbÉH0<7Ñ8∆Gb‡Ç±-ÇÅbÅ¬-ÒTπ?wc°˛‹1«¢œyBØffè∫÷ú}|bKMFÌñ0‘»æèÒúÛòc´∆z•æû˚ÂØÀ˚Â∑ÀÁˇbS∏E¢$a™ïc@ê·ï2—D®© µ„l™è¿" ã,á%•(3d*º;3ÈÓNCHπ/∆Üä•û€"dN>Û“wØm9G†®≥™G±WÂπ™ÁÃw’´∂√¥Âx‚Xﬂô«7Ò∂å•FÈ†{∑•‚÷y34*é∑%†Hé∑ê Ωâ∑5‡Ó“Üvjª¥aı<≈™3V´…∞råêK⁄∞rd®Á3G—öcp›±˙=yÆÔƒ„eº∫[å¬)<ï“èæ9G†“ ÷X‹£J »Å1EÊ≤9§é£®é0`£ûcNëÅÿì%%ü|JÔ‡eÏ¨èå~‹2óû≥jˇj]⁄ø[Â®´{bÚm»2~˙Õ–òRÆπØ±ÙCÊ&Äô6Ãú•3Iπw Ú∏Pâ[±Ó(fs≥;ädKûÃlr√¨ıÊÜP©ı)Ê⁄ œõgé°V«aõc∏=Xq?±y˝ ®±o…{·∂sÉ=.Çı“zj«º¥AˆƒY'U»VóBÊ êy/sE®Á≠3G!õcê›±⁄=XW˜ƒ‰GÙ¥ì(PÂ>!5éQb§±åi1V`	‰<è‹2
-4◊Û2ä@¶q?´ë†¶2Ó -•_ç>Ô“€≠±ú”µ±ºuXÆÍ9±›´2ª7¨Ù-q.Óâ«ÀLZ›˘jC_oπ≈wˆ§„]⁄ËNÌpó6∂®luNcke[¶%ñq=≠ß(A;möJW√kÜ’Ó©kqg?Ï√çk)„’ózØ%séÒñç%˜,Øøôπ≈¿µ 5ñÕheº˘ñ#4Ÿõ≥¨Ã`°Ò≤¶û ;xÍΩ◊ˇèn‹Úñû3Z˜Æö¨{≠ho^]◊ç◊ø,JLÓ16ÆÙsjx˚«ox{CTÒBM+‹e8[3¸,hËD•”⁄Uò°-ï»—ÊÌi≥‘1ºÀŸ õ£à-÷?y˝ÜHR?éXè´#ˆ#≠àÁ°7¬K‡°7æK[å.ºkJ≈´E)^N§‚≠O	|ÀSCŸ.√—ö°k¢≠Ëâ√øÄÂÇÅ$}WÎ^>‹Ü€óüﬂ1D∑wèÈønèﬂ˙ààÈ˙∆UÒI…I≈ìJ'ïØoÃMU9˝mWüÆoúÚˇ≥˘ÔOê\ˇ∏˝z˘Âˆ¥˛Éwæ⁄ "˛º≠ﬂ«r•mÏ~‹∆È àà‚$¸Ø≈∆üÆ≤=Ø´˚
-DWT´
-endstream
-endobj
-17 0 obj
-<</Title(Untitled-3)/Creator(VectorCraft)/Producer(VectorCraft)/ModDate(D:20261130204919Z)/CreationDate(D:20261130204919Z)>>
-endobj
-18 0 obj
-<</Length 1060/Type/Metadata/Subtype/XML>>
-stream
-<?xpacket begin="Ôªø" id="W5M0MpCehiHzreSzNTczkc9d"?><x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="xmp-writer"><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"><rdf:Description rdf:about="" xmlns:dc="http://purl.org/dc/elements/1.1/"  xmlns:xmp="http://ns.adobe.com/xap/1.0/"  xmlns:xmpMM="http://ns.adobe.com/xap/1.0/mm/"  xmlns:xmpTPg="http://ns.adobe.com/xap/1.0/t/pg/"  xmlns:pdf="http://ns.adobe.com/pdf/1.3/" ><dc:title><rdf:Alt><rdf:li xml:lang="x-default">Untitled-3</rdf:li></rdf:Alt></dc:title><xmp:CreatorTool>VectorCraft</xmp:CreatorTool><pdf:Producer>VectorCraft</pdf:Producer><xmp:ModifyDate>2026-11-30T20:49:19+00:00</xmp:ModifyDate><xmp:CreateDate>2026-11-30T20:49:19+00:00</xmp:CreateDate><xmpTPg:NPages>1</xmpTPg:NPages><dc:format>application/pdf</dc:format><xmpMM:InstanceID>RlPE+azqDDyF3QgB1wFwuw==</xmpMM:InstanceID><xmpMM:DocumentID>RlPE+azqDDyF3QgB1wFwuw==</xmpMM:DocumentID><xmpMM:RenditionClass>default</xmpMM:RenditionClass><pdf:PDFVersion>1.7</pdf:PDFVersion></rdf:Description></rdf:RDF></x:xmpmeta><?xpacket end="r"?>
-endstream
-endobj
-19 0 obj
-<</Type/Catalog/Pages 1 0 R/Metadata 18 0 R>>
-endobj
-xref
-0 20
-0000000000 65535 f
-0000000016 00000 n
-0000000067 00000 n
-0000000147 00000 n
-0000000289 00000 n
-0000000600 00000 n
-0000000811 00000 n
-0000000949 00000 n
-0000001228 00000 n
-0000001439 00000 n
-0000001591 00000 n
-0000001669 00000 n
-0000002152 00000 n
-0000003430 00000 n
-0000003508 00000 n
-0000003976 00000 n
-0000005566 00000 n
-0000006727 00000 n
-0000006868 00000 n
-0000008005 00000 n
-trailer
-<</Size 20/Root 19 0 R/Info 17 0 R/ID[(RlPE+azqDDyF3QgB1wFwuw==)(RlPE+azqDDyF3QgB1wFwuw==)]>>
-startxref
-8067
-%%EOF

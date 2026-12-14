@@ -78,7 +78,7 @@ a { color: inherit; }
   border-bottom: 1px solid var(--line);
 }
 .header-row { display: flex; align-items: center; justify-content: space-between; min-height: 68px; gap: 24px; }
-.logo img { width: 160px; height: auto; }
+.logo img { width: 140px; height: auto; }
 .nav { display: flex; align-items: center; gap: 28px; }
 .nav a:not(.btn) { font: 500 13px/1 var(--mono); text-transform: uppercase; letter-spacing: 0.08em; text-decoration: none; padding: 8px 0; }
 .nav a:not(.btn):hover { color: var(--tan); }
@@ -153,6 +153,9 @@ a { color: inherit; }
 .err { color: var(--err); font-size: 13px; margin: 4px 0 0; min-height: 0; }
 .err:empty { display: none; }
 .form-note { font-size: 13px; color: var(--muted); margin: 12px 0 0; text-align: center; }
+.trap { display: none; }
+.form-status { color: var(--err); font-size: 14px; font-weight: 600; margin: 4px 0 12px; }
+.btn[disabled] { opacity: .7; cursor: progress; }
 .quote-success { text-align: center; padding: 24px 0 8px; }
 .quote-success:focus { outline: none; }
 .success-title { font-size: 24px; font-weight: 700; margin-bottom: 8px; }
@@ -266,9 +269,37 @@ section { padding: 88px 0; }
 .contact-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
 .contact-card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px; }
 .contact-card h3 { font: 500 13px/1 var(--mono); text-transform: uppercase; letter-spacing: .1em; color: var(--tan); margin-bottom: 12px; }
-.contact-card p { margin: 0; font-size: 18px; font-weight: 600; }
+.contact-card p { margin: 0; font-size: 18px; font-weight: 600; overflow-wrap: anywhere; }
+.contact-card a { text-underline-offset: 3px; }
+.contact-card a:hover { color: var(--tan); }
 @media (max-width: 960px) { .contact-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 520px) { .contact-grid { grid-template-columns: 1fr; } }
+
+/* Partners */
+.partners { background: var(--paper); }
+.partner-grid { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.partner { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; min-width: 0; }
+.partner-logo {
+  display: grid; place-items: center;
+  aspect-ratio: 3 / 1; margin-bottom: 16px; border-radius: 10px;
+  font: 500 12px/1 var(--mono); text-transform: uppercase; letter-spacing: .1em; color: var(--muted);
+}
+.partner-logo img { max-width: 100%; max-height: 100%; object-fit: contain; filter: grayscale(1); opacity: .85; transition: filter .2s, opacity .2s; }
+.partner:hover .partner-logo img { filter: none; opacity: 1; }
+.partner-name { margin: 0 0 4px; font-size: 17px; font-weight: 700; line-height: 1.3; overflow-wrap: anywhere; }
+.partner-trade { margin: 0; font: 500 12px/1.3 var(--mono); text-transform: uppercase; letter-spacing: .08em; color: var(--tan); }
+.pro-cta {
+  display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px 28px;
+  margin-top: 28px; padding: 22px 24px;
+  background: var(--cream); border-radius: var(--radius);
+}
+.pro-cta p { margin: 0; max-width: 42em; }
+@media (max-width: 960px) { .partner-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) {
+  .partner-grid { gap: 12px; }
+  .partner { padding: 14px; }
+  .partner-name { font-size: 15px; }
+}
 
 /* Placeholder marker: easy to spot until real details arrive */
 .ph { background: rgba(245, 182, 113, .35); outline: 1.5px dashed var(--tan); outline-offset: 2px; border-radius: 3px; }
@@ -282,6 +313,8 @@ section { padding: 88px 0; }
 .site-footer nav a { text-decoration: none; font: 500 13px/1.4 var(--mono); text-transform: uppercase; letter-spacing: .08em; }
 .site-footer nav a:hover { color: var(--orange); }
 .footer-contact .ph { color: var(--cream); background: rgba(245, 182, 113, .2); }
+.footer-contact a { text-underline-offset: 3px; }
+.footer-contact a:hover { color: var(--orange); }
 .footer-base { border-top: 1px solid rgba(238, 235, 216, .15); margin-top: 40px; padding-top: 20px; }
 .footer-base p { font-size: 14px; margin: 0; }
 @media (max-width: 760px) { .footer-grid { grid-template-columns: 1fr; gap: 28px; } }

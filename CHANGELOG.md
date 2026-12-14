@@ -5,6 +5,29 @@ All notable changes to this project are documented here. Format follows
 [Semantic Versioning](https://semver.org/). One entry is added on every push,
 and the version is bumped to match.
 
+## [1.2.2] - 2026-12-13
+
+### Changed
+- The client preview is renamed SWFL Floors, to match the client's new domain,
+  and moved from `preview/flooring-collective/` to `preview/swfl-floors/`. It
+  has the SWFL Floors logo (header, footer, share image and brand files) and
+  the info@swflfloors.com address.
+- The preview's quote form now sends to the form script once that has an
+  address, with a hidden field that catches bots. Until then it still only
+  shows the success message.
+- The Work section card, the home page notes and the README use the new name.
+  The card has a new thumbnail, `thumbs/swfl-floors.jpg`.
+
+### Added
+- A "Who we work with" section in the preview, with eight placeholder partner
+  cards and a "Request a pro quote" button.
+- A redirect page at `preview/flooring-collective/`. The one at
+  `preview/casefloors/` now goes straight to `preview/swfl-floors/`, so the old
+  links and the QR code still work.
+
+### Removed
+- `thumbs/flooring-collective.jpg`.
+
 ## [1.2.1] - 2026-12-01
 
 ### Changed

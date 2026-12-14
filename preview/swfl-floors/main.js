@@ -273,12 +273,46 @@
   });
 
   var success = document.getElementById("quote-success");
+  var status = document.getElementById("quote-status");
+  var submitBtn = form.querySelector('button[type="submit"]');
+  var submitLabel = submitBtn.textContent;
   function showForm() {
     success.hidden = true;
     form.hidden = false;
   }
+  function setStatus(msg) {
+    status.textContent = msg;
+    status.hidden = !msg;
+  }
+  // Where to send people when a request can't go through: the phone number once it's filled in, else the email.
+  function fallbackContact() {
+    var phone = document.querySelector('[data-contact="phone"]');
+    if (phone && !phone.classList.contains("ph")) return "call us at " + phone.textContent.trim();
+    var email = document.querySelector('[data-contact="email"]');
+    return email ? "email us at " + email.textContent.trim() : "try again later";
+  }
+  function showSuccess(data, floor, previewOnly) {
+    var name = data.name.trim().split(/\s+/)[0];
+    document.getElementById("quote-success-msg").textContent =
+      "Thanks, " + name + ". A flooring specialist will reach out at " + data.email.trim() +
+      " about " + (floor ? floor.name : "your") + " flooring for about " +
+      parseInt(data.sqft.replace(/[^\d]/g, ""), 10).toLocaleString() + " sq ft." +
+      (previewOnly ? " (Preview only: this request was not sent.)" : "");
+    form.hidden = true;
+    success.hidden = false;
+    success.focus();
+    form.reset();
+    fillCollections();
+  }
+  function setSending(on) {
+    submitBtn.disabled = on;
+    submitBtn.textContent = on ? "Sending…" : submitLabel;
+  }
+
   form.addEventListener("submit", function (e) {
     e.preventDefault();
+    if (submitBtn.disabled) return;
+    setStatus("");
     var first = null;
     Object.keys(rules).forEach(function (id) {
       if (!check(id) && !first) first = document.getElementById(id);
@@ -289,26 +323,38 @@
     new FormData(form).forEach(function (v, k) { data[k] = v; });
     var floor = FLOORS.filter(function (x) { return x.slug === data.floor; })[0];
 
-    // TODO: no endpoint yet. Set data-endpoint on the form to POST requests somewhere.
+    // Requests go to the Apps Script web app in apps-script/quote-form.gs, which emails them and logs
+    // them to a sheet. Until its /exec URL is in data-endpoint, the form only shows the success message.
     var endpoint = form.getAttribute("data-endpoint");
-    if (endpoint) {
-      fetch(endpoint, { method: "POST", body: new FormData(form) }).catch(function () {});
-    }
+    if (!endpoint) { showSuccess(data, floor, true); return; }
 
-    var name = data.name.trim().split(/\s+/)[0];
-    document.getElementById("quote-success-msg").textContent =
-      "Thanks, " + name + ". A flooring specialist will reach out at " + data.email.trim() +
-      " about " + (floor ? floor.name : "your") + " flooring for about " +
-      parseInt(data.sqft.replace(/[^\d]/g, ""), 10).toLocaleString() + " sq ft. (Preview only: this request was not sent.)";
-    form.hidden = true;
-    success.hidden = false;
-    success.focus();
-    form.reset();
-    fillCollections();
+    var body = new URLSearchParams(data);
+    body.set("floor", floor ? floor.name : "");
+    setSending(true);
+    // URL-encoded with no custom headers keeps this a simple request, which Apps Script accepts cross-origin.
+    fetch(endpoint, { method: "POST", body: body })
+      .then(function (r) { return r.json(); })
+      .then(function (res) {
+        if (!res || res.ok !== true) throw new Error((res && res.error) || "not sent");
+        showSuccess(data, floor, false);
+      })
+      .catch(function () {
+        setStatus("Sorry, your request didn't go through. Please try again, or " + fallbackContact() + ".");
+      })
+      .then(function () { setSending(false); });
   });
   document.getElementById("quote-again").addEventListener("click", function () {
     showForm();
     document.getElementById("q-name").focus();
+  });
+
+  // "Request a pro quote" and similar links preset the installation choice on their way to the form
+  document.querySelectorAll("[data-install]").forEach(function (a) {
+    a.addEventListener("click", function () {
+      showForm();
+      setStatus("");
+      document.getElementById("q-install").value = a.getAttribute("data-install");
+    });
   });
 
   document.getElementById("year").textContent = new Date().getFullYear();

@@ -54,9 +54,9 @@
     "thumb": "thumbs/plumbline.jpg"
   },
   {
-    "slug": "flooring-collective",
+    "slug": "swfl-floors",
     "type": "site",
-    "title": "The Flooring Collective",
+    "title": "SWFL Floors",
     "industry": "Flooring retailer",
     "style": ["warm", "photo-led"],
     "summary": "A client redesign for a factory-direct LVP flooring company, with the quote form and the full floor gallery up front.",
@@ -66,9 +66,9 @@
       "Hover arrows to flip through each floor's room photos",
       "New plank-tile logo and brand files"
     ],
-    "path": "preview/flooring-collective/",
+    "path": "preview/swfl-floors/",
     "reference": "Client project: redesign of the company's existing site, used with permission",
     "added": "2026-11-30",
-    "thumb": "thumbs/flooring-collective.jpg"
+    "thumb": "thumbs/swfl-floors.jpg"
   }
 ]
