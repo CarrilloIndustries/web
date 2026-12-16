@@ -5,6 +5,17 @@ All notable changes to this project are documented here. Format follows
 [Semantic Versioning](https://semver.org/). One entry is added on every push,
 and the version is bumped to match.
 
+## [1.2.3] - 2026-12-15
+
+### Removed
+- The "Rev" cell in the footer's title block, and the script that filled it with the newest
+  catalog date. The block now has three cells.
+
+### Added
+- `.github/workflows/pages.yml` publishes the site without the repo's own records, which
+  `.pagesignore` lists: `VERSION`, `CHANGELOG.md`, `README.md`, `CLAUDE.md`, `BACKLOG.md` and the
+  contact form's `apps-script/`. It takes effect once Settings > Pages > Source is "GitHub Actions".
+
 ## [1.2.2] - 2026-12-13
 
 ### Changed

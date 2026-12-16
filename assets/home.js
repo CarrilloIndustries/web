@@ -226,8 +226,6 @@
       more.textContent = "Show all " + shown.length;
       window.revealWatch(grid);
       doc.getElementById("tb-count").textContent = items.length;
-      var latest = items.reduce(function (a, it) { return (it.added || "") > a ? it.added : a; }, "");
-      doc.getElementById("tb-rev").textContent = latest || "—";
     }
     doc.querySelectorAll(".filters button").forEach(function (b) {
       b.addEventListener("click", function () {
