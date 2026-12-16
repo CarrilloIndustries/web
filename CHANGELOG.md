@@ -12,9 +12,9 @@ and the version is bumped to match.
   catalog date. The block now has three cells.
 
 ### Added
-- `.github/workflows/pages.yml` publishes the site without the repo's own records, which
-  `.pagesignore` lists: `VERSION`, `CHANGELOG.md`, `README.md`, `CLAUDE.md`, `BACKLOG.md` and the
-  contact form's `apps-script/`. It takes effect once Settings > Pages > Source is "GitHub Actions".
+- `.pagesignore` lists the repo's own records, which the site's Cloudflare build (`build.py` in
+  carrilloindustries.github.io) leaves out of /web/: `VERSION`, `CHANGELOG.md`, `README.md`,
+  `CLAUDE.md`, `BACKLOG.md` and the contact form's `apps-script/`.
 
 ## [1.2.2] - 2026-12-13
 

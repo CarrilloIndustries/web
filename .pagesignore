@@ -1,4 +1,4 @@
-# Files the Pages workflow leaves out of the published site (rsync exclude patterns).
+# Files the site's Cloudflare build (build.py in carrilloindustries.github.io) leaves out of /web/.
 # The repo keeps its own records and the contact form's server script; visitors never see them.
 .git/
 .github/
